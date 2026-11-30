@@ -11,7 +11,7 @@ from urllib.parse import quote
 from urllib.request import urlopen
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
-MAIN_ROUTES = ("/", "/documentation", "/download", "/experiment-runner/")
+MAIN_ROUTES = ("/", "/documentation", "/download", "/experiment-runner/", "/preprint/")
 
 
 def audit(pages: Path, base_url: str) -> dict:

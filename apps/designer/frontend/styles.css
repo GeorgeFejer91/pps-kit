@@ -588,6 +588,14 @@ code {
 
 .site-tab-list[hidden] { display: none; }
 
+#hosted-preprint-link:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--primary);
+  text-underline-offset: 0.18em;
+}
+
 .site-tab {
   min-width: 0;
   min-height: 50px;

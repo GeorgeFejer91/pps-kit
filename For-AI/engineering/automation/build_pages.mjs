@@ -152,6 +152,21 @@ async function stagePhoneStudies(output) {
   await copyVerified(join(source, "index.json"), join(destination, "index.json"), "Phone study catalogue");
 }
 
+export async function linkPreprintIfAvailable(directory) {
+  const manuscript = await stat(join(directory, "pps-kit.pdf")).catch((error) => {
+    if (error.code === "ENOENT") return null;
+    throw error;
+  });
+  if (!manuscript) return;
+  if (!manuscript.isFile() || manuscript.size === 0) throw new Error("Expected a nonempty preprint PDF.");
+
+  const page = join(directory, "index.html");
+  const html = await readFile(page, "utf8");
+  const status = '<p id="manuscript-status">Manuscript in preparation.</p>';
+  if (!html.includes(status)) throw new Error("Missing preprint manuscript status.");
+  await writeFile(page, html.replace(status, '<p id="manuscript-status"><a href="pps-kit.pdf">Read the full preprint (PDF)</a></p>'));
+}
+
 export async function assemblePages(output = canonicalOutput) {
   const resolvedOutput = resolve(output);
   const companionIndex = join(runnerCompiled, "companion", "index.html");
@@ -179,6 +194,7 @@ export async function assemblePages(output = canonicalOutput) {
 
   await prepareOutput(resolvedOutput);
   await cp(website, resolvedOutput, { recursive: true });
+  await linkPreprintIfAvailable(join(resolvedOutput, "preprint"));
   await cp(designerCompiled, join(resolvedOutput, "app"), { recursive: true });
   await cp(join(designerFrontend, "pps_toolkit_icon.png"), join(resolvedOutput, "app", "pps_toolkit_icon.png"));
   await cp(join(resources, "assets", "preloads"), join(resolvedOutput, "assets", "preloads"), { recursive: true });

@@ -6,7 +6,7 @@ import { dirname, join, resolve } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
 
-import { assemblePages } from "./build_pages.mjs";
+import { assemblePages, linkPreprintIfAvailable } from "./build_pages.mjs";
 
 
 const scriptDir = dirname(fileURLToPath(import.meta.url));
@@ -45,13 +45,32 @@ async function exists(path) {
   return Boolean(await stat(path).catch(() => null));
 }
 
+test("preprint offers a same-site PDF only when the manuscript is staged", async () => {
+  const directory = await mkdtemp(join(tmpdir(), "pps-preprint-"));
+  try {
+    const source = await readFile(join(root, "website/preprint/index.html"), "utf8");
+    const page = join(directory, "index.html");
+    await writeFile(page, source);
+    await linkPreprintIfAvailable(directory);
+    assert.equal(await readFile(page, "utf8"), source);
+    assert.doesNotMatch(source, /href="pps-kit\.pdf"/u);
+    await writeFile(join(directory, "pps-kit.pdf"), "%PDF-1.7\nfixture");
+    await linkPreprintIfAvailable(directory);
+    const published = await readFile(page, "utf8");
+    assert.match(published, /href="pps-kit\.pdf"/u);
+    assert.doesNotMatch(published, /Manuscript in preparation/u);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+
 test("Pages assembly publishes only the canonical browser companion bytes", async () => {
   const temporaryRoot = await mkdtemp(join(tmpdir(), "pps-pages-"));
   const output = join(temporaryRoot, "pages");
   try {
     assert.equal(await assemblePages(output), resolve(output));
 
-    for (const route of ["index.html", "documentation/index.html", "download/index.html", ".nojekyll"]) {
+    for (const route of ["index.html", "documentation/index.html", "download/index.html", "preprint/index.html", ".nojekyll"]) {
       assert.equal(await exists(join(output, route)), true, `missing existing Pages route ${route}`);
     }
     assert.equal((await readFile(join(output, "CNAME"), "utf8")).trim(), "ppskit.com");

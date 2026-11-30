@@ -3,6 +3,11 @@
 Reviewed: 2026-11-12. Overall completion goal: **OPEN**.
 This file is the active checklist and handoff owner; replace state, do not append logs.
 
+The [companion preprint](https://ppskit.com/preprint/) has a public abstract
+and a reserved same-site PDF location. The manuscript is in preparation.
+The [Pages guide](../docs/GITHUB_PAGES_DASHBOARD.md#architecture) records how
+to publish the finished PDF.
+
 - **Goal:** deliver the [standalone study preview PWA and offline Planner +
   Runner suite](evolving_goals.md#2026-11-10--two-ways-to-use-pps-kit), with the
   refreshed UI and three Windows editions (Planner, Runner, and their suite).

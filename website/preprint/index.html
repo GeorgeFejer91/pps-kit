@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Preprint | Peripersonal Space Toolkit</title>
+  <meta name="description" content="Abstract and publication status of the methods paper accompanying the Peripersonal Space Toolkit.">
+  <link rel="canonical" href="https://ppskit.com/preprint/">
+  <link rel="icon" type="image/png" href="../app/pps_toolkit_icon.png">
+  <style>
+    :root { color-scheme: light dark; font-family: "Aptos", Arial, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f5f1; color: #202621; }
+    main { max-width: 48rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem; overflow-wrap: break-word; }
+    nav { display: flex; flex-wrap: wrap; column-gap: 1.5rem; border-bottom: 1px solid #bcc7bd; }
+    nav a { padding-block: 0.75rem; }
+    a { color: #246b55; text-underline-offset: 0.17em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    h1 { font-size: clamp(1.75rem, 1.4rem + 1vw, 2.4rem); line-height: 1.15; margin: 1.75rem 0 0.6rem; }
+    h2 { margin: 2rem 0 0.5rem; font-size: 1.3rem; }
+    p { font-size: 1.0625rem; line-height: 1.55; }
+    #manuscript-status { margin: 0; }
+    .keywords { border-top: 1px solid #bcc7bd; padding-top: 1rem; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #202723; color: #f1f5f2; }
+      a { color: #97d8b4; }
+    }
+    @media print {
+      body { background: white; color: black; }
+      nav { display: none; }
+      main { max-width: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="PPS Kit">
+      <a href="../">PPS Kit</a>
+      <a href="../documentation/">Documentation</a>
+    </nav>
+    <article aria-labelledby="paper-title">
+      <h1 id="paper-title">PPS Kit for designing and sharing audio-tactile peripersonal-space experiments</h1>
+      <p id="manuscript-status">Manuscript in preparation.</p>
+      <h2>Abstract</h2>
+      <p>Peripersonal space is the region immediately surrounding the body. Researchers probe its extent by measuring how quickly people respond to touch at different points along the path of an approaching sound. Because the sound reaches its nearest position late in the trial, faster responses at near distances may also reflect anticipation of the tactile target. We review how published protocols simulate auditory distance, choose baseline conditions, and use reaction times to estimate the extent of peripersonal space. We introduce the Peripersonal Space Toolkit (PPS Kit), open-source software for designing and running these experiments. A methods matrix links choices in the reviewed studies, such as presenting touch alone or pairing it with a stationary sound, to the corresponding toolkit settings.</p>
+      <p>The toolkit provides a graphical interface for previewing published designs and configuring experiments without writing code. To create an approaching sound, researchers choose continuous noise or a train of noise bursts, set its path toward the body, and specify how its level changes with distance. PPS Kit generates the headphone signals using the 3D Tune-In AudioToolkit, a binaural rendering package tested for distortion with moving sound sources. In the same interface, researchers set the timing of touch relative to sound onset and arrange target, baseline, and catch trials into randomized blocks. The Experiment Runner presents the trials and records responses. By sharing the experiment profile and its trial schedule, researchers can compare published methods, replicate protocols across laboratories using a common workflow, and extend the paradigm by varying individual design choices.</p>
+      <p class="keywords"><strong>Keywords</strong> · peripersonal space, audio-tactile integration, looming sounds, experimental methods, reproducibility</p>
+    </article>
+  </main>
+</body>
+</html>
