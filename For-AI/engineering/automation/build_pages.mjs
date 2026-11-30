@@ -163,8 +163,13 @@ export async function linkPreprintIfAvailable(directory) {
   const page = join(directory, "index.html");
   const html = await readFile(page, "utf8");
   const status = '<p id="manuscript-status">Manuscript in preparation.</p>';
-  if (!html.includes(status)) throw new Error("Missing preprint manuscript status.");
-  await writeFile(page, html.replace(status, '<p id="manuscript-status"><a href="pps-kit.pdf">Read the full preprint (PDF)</a></p>'));
+  const preview = 'href="pps-kit-preview.pdf" download aria-label="Download PDF of the abstract"';
+  if (!html.includes(status) || !html.includes(preview)) {
+    throw new Error("Missing preprint manuscript status or abstract download.");
+  }
+  await writeFile(page, html
+    .replace(status, "")
+    .replace(preview, 'href="pps-kit.pdf" download aria-label="Download PDF of the full preprint"'));
 }
 
 export async function assemblePages(output = canonicalOutput) {
@@ -194,7 +199,9 @@ export async function assemblePages(output = canonicalOutput) {
 
   await prepareOutput(resolvedOutput);
   await cp(website, resolvedOutput, { recursive: true });
-  await linkPreprintIfAvailable(join(resolvedOutput, "preprint"));
+  const preprint = join(resolvedOutput, "preprint");
+  await requireFile(join(preprint, "pps-kit-preview.pdf"), "public abstract PDF");
+  await linkPreprintIfAvailable(preprint);
   await cp(designerCompiled, join(resolvedOutput, "app"), { recursive: true });
   await cp(join(designerFrontend, "pps_toolkit_icon.png"), join(resolvedOutput, "app", "pps_toolkit_icon.png"));
   await cp(join(resources, "assets", "preloads"), join(resolvedOutput, "assets", "preloads"), { recursive: true });

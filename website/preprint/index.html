@@ -15,18 +15,61 @@
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--bg); color: var(--text); min-width: 0; }
     header { padding: 0.75rem clamp(0.5rem, 2vw, 1.5rem); background: var(--surface); border-bottom: 1px solid var(--line); font: 0.875rem "Aptos", "Noto Sans", "Helvetica Neue", sans-serif; }
-    main { max-width: 48rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem; overflow-wrap: break-word; }
+    main {
+      width: min(210mm, calc(100% - 1rem));
+      margin: clamp(0.75rem, 3vw, 1.75rem) auto 3rem;
+      min-width: 0;
+      overflow-wrap: break-word;
+    }
+    .paper-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 0.625rem;
+    }
+    .pdf-download {
+      display: grid;
+      place-items: center;
+      min-width: 0;
+      min-height: max(44px, var(--pretext-min-height, 0px));
+      padding: 0.5rem 0.875rem;
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      background: var(--surface);
+      font: 600 0.875rem/1.4 Arial, sans-serif;
+      text-align: center;
+      text-decoration: none;
+    }
+    .pdf-download:hover { background: var(--surface-2); text-decoration: underline; }
+    .pdf-download[data-pretext-result="no-fit"] { overflow-wrap: anywhere; }
+    article {
+      padding: clamp(1rem, 6vw, 22mm);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      box-shadow: 0 2px 8px rgb(0 0 0 / 0.08);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    @media screen and (min-width: 52rem) {
+      article { min-height: 297mm; }
+    }
     a { color: var(--primary); text-underline-offset: 0.17em; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-    h1 { font-size: clamp(1.75rem, 1.4rem + 1vw, 2.4rem); line-height: 1.15; margin: 1.75rem 0 0.6rem; }
-    h2 { margin: 2rem 0 0.5rem; font-size: 1.3rem; }
-    p { font-size: 1.0625rem; line-height: 1.55; }
-    #manuscript-status { margin: 0; }
-    .keywords { border-top: 1px solid #bcc7bd; padding-top: 1rem; }
+    h1 { font: 700 clamp(1.625rem, 1.4rem + 1vw, 2.25rem)/1.15 Arial, sans-serif; margin: 0 0 0.625rem; }
+    h2 { margin: 1.5rem 0 0.5rem; font: 700 1.125rem/1.3 Arial, sans-serif; }
+    p { margin: 0 0 0.875rem; font-size: 1.0625rem; line-height: 1.55; }
+    #manuscript-status { margin: 0; color: var(--muted); font: 0.875rem/1.4 Arial, sans-serif; }
+    .keywords { margin: 1.25rem 0 0; border-top: 1px solid var(--line); padding-top: 0.75rem; }
+    @page { size: A4; margin: 22mm; }
     @media print {
       body { background: white; color: black; }
-      header { display: none; }
-      main { max-width: none; padding: 0; }
+      :root { color-scheme: light; }
+      header, .paper-actions { display: none; }
+      main { width: auto; margin: 0; }
+      article { padding: 0; border: 0; background: white; box-shadow: none; }
+      h1 { font-size: 22pt; }
+      h2 { font-size: 12pt; break-after: avoid; }
+      p { font-size: 11pt; orphans: 3; widows: 3; }
+      #manuscript-status { color: #444; }
+      .keywords { border-color: #aaa; }
     }
   </style>
 </head>
@@ -41,6 +84,9 @@
     </nav>
   </header>
   <main>
+    <div class="paper-actions">
+      <a class="pdf-download" href="pps-kit-preview.pdf" download aria-label="Download PDF of the abstract" data-pretext>Download PDF</a>
+    </div>
     <article aria-labelledby="paper-title">
       <h1 id="paper-title">PPS Kit for designing and sharing audio-tactile peripersonal-space experiments</h1>
       <p id="manuscript-status">Manuscript in preparation.</p>

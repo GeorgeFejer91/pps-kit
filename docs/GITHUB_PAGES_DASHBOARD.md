@@ -7,9 +7,12 @@ verification and Pages.
 ## Architecture
 
 The primary navigation links to the [companion preprint](https://ppskit.com/preprint/).
-The public abstract lives in `website/preprint/index.html`. To publish the full
-manuscript, place the release PDF at `website/preprint/pps-kit.pdf`. The Pages
-build then replaces the preparation notice with a same-site PDF link.
+The public abstract lives in `website/preprint/index.html`. **Download PDF**
+serves its A4 preview at `website/preprint/pps-kit-preview.pdf`. When the
+full manuscript is approved for publication, place its release PDF at
+`website/preprint/pps-kit.pdf`. Pages then points the same button at the full
+manuscript and removes the preparation notice. The [preprint formatting rules](../For-AI/research/publication/README.md#preprint-formatting-rules)
+cover the manuscript and public preview.
 
 - The site navigation opens **Experiment Planner**, **Experiment Runner**,
   **Documentation**, **Preprint**, and **Downloads** in that order.

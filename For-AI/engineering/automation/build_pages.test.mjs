@@ -45,7 +45,7 @@ async function exists(path) {
   return Boolean(await stat(path).catch(() => null));
 }
 
-test("preprint offers a same-site PDF only when the manuscript is staged", async () => {
+test("preprint downloads the abstract until the full manuscript is staged", async () => {
   const directory = await mkdtemp(join(tmpdir(), "pps-preprint-"));
   try {
     const source = await readFile(join(root, "website/preprint/index.html"), "utf8");
@@ -53,11 +53,13 @@ test("preprint offers a same-site PDF only when the manuscript is staged", async
     await writeFile(page, source);
     await linkPreprintIfAvailable(directory);
     assert.equal(await readFile(page, "utf8"), source);
+    assert.match(source, /href="pps-kit-preview\.pdf" download aria-label="Download PDF of the abstract"/u);
     assert.doesNotMatch(source, /href="pps-kit\.pdf"/u);
     await writeFile(join(directory, "pps-kit.pdf"), "%PDF-1.7\nfixture");
     await linkPreprintIfAvailable(directory);
     const published = await readFile(page, "utf8");
-    assert.match(published, /href="pps-kit\.pdf"/u);
+    assert.match(published, /href="pps-kit\.pdf" download aria-label="Download PDF of the full preprint"/u);
+    assert.doesNotMatch(published, /href="pps-kit-preview\.pdf"/u);
     assert.doesNotMatch(published, /Manuscript in preparation/u);
   } finally {
     await rm(directory, { recursive: true, force: true });
@@ -74,6 +76,9 @@ test("Pages assembly publishes only the canonical browser companion bytes", asyn
       assert.equal(await exists(join(output, route)), true, `missing existing Pages route ${route}`);
     }
     assert.equal((await readFile(join(output, "CNAME"), "utf8")).trim(), "ppskit.com");
+
+    const previewBytes = await readFile(join(output, "preprint", "pps-kit-preview.pdf"));
+    assert.equal(previewBytes.subarray(0, 5).toString("ascii"), "%PDF-");
 
     for (const entry of ["app/index.html", "experiment-runner/index.html", "preprint/index.html"]) {
       const html = await readFile(join(output, entry), "utf8");

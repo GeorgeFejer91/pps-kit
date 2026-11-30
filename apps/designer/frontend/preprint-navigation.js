@@ -3,4 +3,4 @@ import { initializeBoundedText } from "../../../packages/pps-resources/assets/ui
 import { initializeTheme } from "../../../packages/pps-resources/assets/ui/theme.mjs";
 
 initializeTheme();
-initializeBoundedText(document.querySelector(".hosted-page-nav"), pretext);
+initializeBoundedText(document.body, pretext);

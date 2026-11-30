@@ -3,11 +3,15 @@
 Reviewed: 2026-11-12. Overall completion goal: **OPEN**.
 This file is the active checklist and handoff owner; replace state, do not append logs.
 
-The **Preprint** tab between Documentation and Downloads opens the
-[companion preprint](https://ppskit.com/preprint/). It has a public abstract
-and a reserved same-site PDF location. The manuscript is in preparation.
-The [Pages guide](../docs/GITHUB_PAGES_DASHBOARD.md#architecture) records how
-to publish the finished PDF.
+The [companion preprint](https://ppskit.com/preprint/) uses an A4-width
+preview with a top-right **Download PDF** link for the public abstract.
+The [preprint formatting rules](research/publication/README.md#preprint-formatting-rules)
+use *Nature Human Behaviour*'s Resource format as the working model.
+Local Chromium verified 320–1440 CSS px reflow, light and dark appearance,
+keyboard download and 200% text with spacing. The selectable one-page A4
+PDF matches the abstract, and all three Pages assembly tests passed.
+The manuscript remains in preparation. The next publication check is
+GitHub Pages deployment and live PDF download verification.
 
 - **Goal:** deliver the [standalone study preview PWA and offline Planner +
   Runner suite](evolving_goals.md#2026-11-10--two-ways-to-use-pps-kit), with the
