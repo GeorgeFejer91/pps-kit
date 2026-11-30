@@ -3,7 +3,8 @@
 Reviewed: 2026-11-12. Overall completion goal: **OPEN**.
 This file is the active checklist and handoff owner; replace state, do not append logs.
 
-The [companion preprint](https://ppskit.com/preprint/) has a public abstract
+The **Preprint** tab between Documentation and Downloads opens the
+[companion preprint](https://ppskit.com/preprint/). It has a public abstract
 and a reserved same-site PDF location. The manuscript is in preparation.
 The [Pages guide](../docs/GITHUB_PAGES_DASHBOARD.md#architecture) records how
 to publish the finished PDF.

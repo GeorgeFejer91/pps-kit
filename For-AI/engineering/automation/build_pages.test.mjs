@@ -75,6 +75,17 @@ test("Pages assembly publishes only the canonical browser companion bytes", asyn
     }
     assert.equal((await readFile(join(output, "CNAME"), "utf8")).trim(), "ppskit.com");
 
+    for (const entry of ["app/index.html", "experiment-runner/index.html", "preprint/index.html"]) {
+      const html = await readFile(join(output, entry), "utf8");
+      const nav = html.match(/<nav\b[^>]*class="[^"]*hosted-page-nav[^"]*"[^>]*>([\s\S]*?)<\/nav>/u)?.[1];
+      assert.ok(nav, `missing primary navigation in ${entry}`);
+      const links = [...nav.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>/gu)];
+      const base = new URL(entry, "https://example.org/pps-kit/");
+      assert.deepEqual(links.map((link) => new URL(link[1], base).pathname),
+        ["", "experiment-runner/", "documentation/", "preprint/", "download/"].map((path) => "/pps-kit/" + path));
+      if (entry === "preprint/index.html") assert.match(links[3][0], /aria-current="page"/u);
+    }
+
     const sourceIndex = await readFile(join(runnerCompiled, "companion", "index.html"));
     const stagedIndex = await readFile(join(output, "experiment-runner", "index.html"));
     assert.deepEqual(stagedIndex, sourceIndex);

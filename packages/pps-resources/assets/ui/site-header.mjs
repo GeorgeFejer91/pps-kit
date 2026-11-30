@@ -1,12 +1,13 @@
 export function initializeSiteHeader(header, themeToggle) {
   const phone = window.matchMedia("(max-width: 760px)");
+  const narrowPhone = window.matchMedia("(max-width: 370px)");
   const stickyDesktop = window.matchMedia("(width > 1400px)");
   const sidebar = themeToggle?.parentElement;
   const nav = header.querySelector(".site-tab-list:not([hidden])");
 
   function positionThemeToggle() {
     if (!themeToggle) return;
-    const parent = phone.matches ? nav : sidebar;
+    const parent = narrowPhone.matches ? header.querySelector(".site-status") : phone.matches ? nav : sidebar;
     if (themeToggle.parentElement === parent) return;
     const focused = document.activeElement === themeToggle;
     parent.append(themeToggle);
@@ -24,6 +25,7 @@ export function initializeSiteHeader(header, themeToggle) {
   positionThemeToggle();
   updateHeaderHeight();
   phone.addEventListener("change", positionThemeToggle);
+  narrowPhone.addEventListener("change", positionThemeToggle);
   window.addEventListener("resize", updateHeaderHeight);
   const resize = new ResizeObserver(updateHeaderHeight);
   resize.observe(header, { box: "border-box" });

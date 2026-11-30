@@ -113,7 +113,10 @@ def audit_shared_shell(browser, origin):
                 expect(current.locator("[data-pretext]:visible")).to_have_attribute(
                     "data-pretext-result", re.compile("fit|reflow|dom-fallback")
                 )
-                theme_parent = nav if width <= 760 else app.locator(".rail")
+                if width <= 370:
+                    theme_parent = app.locator(".site-status")
+                else:
+                    theme_parent = nav if width <= 760 else app.locator(".rail")
                 expect(theme_parent.get_by_role("button", name="Dark theme")).to_have_attribute(
                     "aria-pressed", "true"
                 )
@@ -159,11 +162,18 @@ def audit_routes(browser, origin):
         page.goto(f"{origin}/download/")
         app = page.frame_locator("iframe")
         nav = app.get_by_role("navigation", name="PPS Kit", exact=True)
-        names = ("Experiment Planner", "Experiment Runner", "Documentation", "Downloads")
+        names = ("Experiment Planner", "Experiment Runner", "Documentation", "Preprint", "Downloads")
         links = nav.get_by_role("link")
         expect(links).to_have_count(len(names))
         for index, name in enumerate(names):
             expect(links.nth(index)).to_have_accessible_name(name)
+        nav.get_by_role("link", name="Preprint").press("Enter")
+        page.wait_for_url(f"{origin}/preprint/")
+        paper_nav = page.get_by_role("navigation", name="PPS Kit")
+        expect(paper_nav.get_by_role("link", name="Preprint")).to_have_attribute("aria-current", "page")
+        expect(page.get_by_role("heading", name="Abstract")).to_be_visible()
+        paper_nav.get_by_role("link", name="Downloads").press("Enter")
+        page.wait_for_url(f"{origin}/download/")
         expect(nav.get_by_role("link", name="Downloads")).to_have_attribute("aria-current", "page")
         expect(app.locator(".windows-installers h3")).to_have_count(3)
         for position, (title, icon) in enumerate([
@@ -208,7 +218,7 @@ def audit_routes(browser, origin):
         expect(app.locator("#designer-capability-badge")).to_be_hidden()
         expect(runner.locator(".tab-label-short")).to_have_text("Runner")
         expect(runner.locator(".tab-label-short")).to_be_visible()
-        theme = nav.locator("#designer-theme-toggle")
+        theme = app.locator(".site-status #designer-theme-toggle")
         expect(theme).to_be_visible()
         pressed = theme.get_attribute("aria-pressed")
         theme.press("Enter")

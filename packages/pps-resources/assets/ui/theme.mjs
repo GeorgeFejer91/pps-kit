@@ -9,8 +9,10 @@ export function initializeTheme(toggle) {
   function applyTheme() {
     const theme = preference || (system.matches ? "dark" : "light");
     root.dataset.theme = theme;
-    toggle.setAttribute("aria-pressed", String(theme === "dark"));
-    toggle.title = theme === "dark" ? "Use light theme" : "Use dark theme";
+    if (toggle) {
+      toggle.setAttribute("aria-pressed", String(theme === "dark"));
+      toggle.title = theme === "dark" ? "Use light theme" : "Use dark theme";
+    }
     if (themeColor) themeColor.content = getComputedStyle(root).backgroundColor;
   }
 
@@ -24,7 +26,7 @@ export function initializeTheme(toggle) {
     applyTheme();
   }
 
-  toggle.addEventListener("click", () => {
+  toggle?.addEventListener("click", () => {
     preference = root.dataset.theme === "dark" ? "light" : "dark";
     try {
       localStorage.setItem(THEME_KEY, preference);

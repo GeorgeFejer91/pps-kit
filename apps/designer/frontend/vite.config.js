@@ -33,5 +33,13 @@ export default defineConfig({
     emptyOutDir: true,
     sourcemap: true,
     target: ["es2022", "chrome109", "firefox115"],
+    rollupOptions: {
+      input: { index: resolve("index.html"), "preprint-navigation": resolve("preprint-navigation.js") },
+      output: {
+        entryFileNames: (entry) => entry.name === "preprint-navigation"
+          ? "assets/preprint-navigation.js"
+          : "assets/[name]-[hash].js",
+      },
+    },
   },
 });

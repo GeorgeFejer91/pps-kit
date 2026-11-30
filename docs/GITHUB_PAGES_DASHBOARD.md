@@ -6,13 +6,13 @@ verification and Pages.
 
 ## Architecture
 
-The hosted Planner header links to the [companion preprint](https://ppskit.com/preprint/).
+The primary navigation links to the [companion preprint](https://ppskit.com/preprint/).
 The public abstract lives in `website/preprint/index.html`. To publish the full
 manuscript, place the release PDF at `website/preprint/pps-kit.pdf`. The Pages
 build then replaces the preparation notice with a same-site PDF link.
 
 - The site navigation opens **Experiment Planner**, **Experiment Runner**,
-  **Documentation**, and **Downloads** in that order.
+  **Documentation**, **Preprint**, and **Downloads** in that order.
 - The Planner is an installable PWA. Online navigation fetches the current
   page. Offline navigation uses a complete cached build and the verified Study 5
   preview assets. After a new build finishes caching, the worker activates and

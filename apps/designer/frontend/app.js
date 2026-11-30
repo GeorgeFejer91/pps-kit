@@ -9468,7 +9468,6 @@ function reportError(error) {
 loadResizableLayoutSettings();
 if (HOSTED_SITE) {
   $("hosted-page-nav").hidden = false;
-  $("hosted-preprint-link").hidden = false;
   $("local-page-tabs").hidden = true;
   $("open-browser-app").href = "../";
 }

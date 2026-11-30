@@ -8,37 +8,39 @@
   <meta name="description" content="Abstract and publication status of the methods paper accompanying the Peripersonal Space Toolkit.">
   <link rel="canonical" href="https://ppskit.com/preprint/">
   <link rel="icon" type="image/png" href="../app/pps_toolkit_icon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="../app/assets/preprint-navigation.js"></script>
   <style>
-    :root { color-scheme: light dark; font-family: "Aptos", Arial, sans-serif; }
+    :root { font-family: "Aptos", Arial, sans-serif; }
     * { box-sizing: border-box; }
-    body { margin: 0; background: #f4f5f1; color: #202621; }
+    body { margin: 0; background: var(--bg); color: var(--text); min-width: 0; }
+    header { padding: 0.75rem clamp(0.5rem, 2vw, 1.5rem); background: var(--surface); border-bottom: 1px solid var(--line); font: 0.875rem "Aptos", "Noto Sans", "Helvetica Neue", sans-serif; }
     main { max-width: 48rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem; overflow-wrap: break-word; }
-    nav { display: flex; flex-wrap: wrap; column-gap: 1.5rem; border-bottom: 1px solid #bcc7bd; }
-    nav a { padding-block: 0.75rem; }
-    a { color: #246b55; text-underline-offset: 0.17em; }
+    a { color: var(--primary); text-underline-offset: 0.17em; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
     h1 { font-size: clamp(1.75rem, 1.4rem + 1vw, 2.4rem); line-height: 1.15; margin: 1.75rem 0 0.6rem; }
     h2 { margin: 2rem 0 0.5rem; font-size: 1.3rem; }
     p { font-size: 1.0625rem; line-height: 1.55; }
     #manuscript-status { margin: 0; }
     .keywords { border-top: 1px solid #bcc7bd; padding-top: 1rem; }
-    @media (prefers-color-scheme: dark) {
-      body { background: #202723; color: #f1f5f2; }
-      a { color: #97d8b4; }
-    }
     @media print {
       body { background: white; color: black; }
-      nav { display: none; }
+      header { display: none; }
       main { max-width: none; padding: 0; }
     }
   </style>
 </head>
 <body>
-  <main>
-    <nav aria-label="PPS Kit">
-      <a href="../">PPS Kit</a>
-      <a href="../documentation/">Documentation</a>
+  <header>
+    <nav class="site-tab-list hosted-page-nav" aria-label="PPS Kit">
+      <a class="button-link site-tab" href="../" aria-label="Experiment Planner"><span class="tab-label-full" data-pretext>Experiment Planner</span><span class="tab-label-short" aria-hidden="true" data-pretext>Planner</span></a>
+      <a class="button-link site-tab" href="../experiment-runner/" aria-label="Experiment Runner"><span class="tab-label-full" data-pretext>Experiment Runner</span><span class="tab-label-short" aria-hidden="true" data-pretext>Runner</span></a>
+      <a class="button-link site-tab" href="../documentation/" aria-label="Documentation"><span class="tab-label-full" data-pretext>Documentation</span><span class="tab-label-short" aria-hidden="true" data-pretext>Docs</span></a>
+      <a class="button-link site-tab" href="./" aria-current="page"><span data-pretext>Preprint</span></a>
+      <a class="button-link site-tab" href="../download/"><span data-pretext>Downloads</span></a>
     </nav>
+  </header>
+  <main>
     <article aria-labelledby="paper-title">
       <h1 id="paper-title">PPS Kit for designing and sharing audio-tactile peripersonal-space experiments</h1>
       <p id="manuscript-status">Manuscript in preparation.</p>
