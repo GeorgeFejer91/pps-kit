@@ -3,15 +3,19 @@
 Reviewed: 2026-11-12. Overall completion goal: **OPEN**.
 This file is the active checklist and handoff owner; replace state, do not append logs.
 
-The [companion preprint](https://ppskit.com/preprint/) uses an A4-width
-preview with a top-right **Download PDF** link for the public abstract.
-The [preprint formatting rules](research/publication/README.md#preprint-formatting-rules)
+**Preprint preview: VERIFIED LIVE (2026-11-30).** The [companion preprint](https://ppskit.com/preprint/)
+has an A4-width preview and a top-right **Download PDF** link. The
+[formatting rules](research/publication/README.md#preprint-formatting-rules)
 use *Nature Human Behaviour*'s Resource format as the working model.
-Local Chromium verified 320–1440 CSS px reflow, light and dark appearance,
-keyboard download and 200% text with spacing. The selectable one-page A4
-PDF matches the abstract, and all three Pages assembly tests passed.
-The manuscript remains in preparation. The next publication check is
-GitHub Pages deployment and live PDF download verification.
+[Pages run 46473093747](https://github.com/GeorgeFejer91/pps-kit/actions/runs/46473093747)
+deployed `5621735` on its second attempt after the deploy step initially
+could not see the uploaded artifact. The canonical builds and three Pages
+assembly tests passed. Local and live Chromium checked 320–1440 CSS px
+reflow, light and dark appearance, 200% text with spacing, and keyboard
+download. The selectable one-page A4 PDF matches the public abstract.
+The live audit matched all 623 staged files after a single HTTP 503 retry,
+and all five routes returned HTTP 200. The manuscript remains in preparation. Prepare the 150-word submission
+abstract for the next manuscript revision.
 
 - **Goal:** deliver the [standalone study preview PWA and offline Planner +
   Runner suite](evolving_goals.md#2026-11-10--two-ways-to-use-pps-kit), with the

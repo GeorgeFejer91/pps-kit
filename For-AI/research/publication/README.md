@@ -25,7 +25,7 @@ unlicensed third-party assets here.
 Use *Nature Human Behaviour*'s **Resource** format as the working model for
 the PPS Kit methods paper. The journal lists broadly useful research tools
 under Resource. Confirm the submission category and current rules when the
-manuscript is ready. Guidelines checked 2026-11-30. [Content types](https://www.nature.com/nathumbehav/content#Resource)
+manuscript is ready. Guidelines checked 2026-11-30. [Content types](https://www.nature.com/nathumbehav/content)
 
 ### Manuscript for submission
 
@@ -41,12 +41,13 @@ manuscript is ready. Guidelines checked 2026-11-30. [Content types](https://www.
   abstract, Methods, references, and figure legends. Allow up to eight main
   figures and tables combined. References have no stated number limit.
   [Content types](https://www.nature.com/nathumbehav/content)
-- Use one consecutively numbered reference list with Nature-style citations
-  ordered by first appearance, including Methods. Number figures and tables
-  in order, cite them in the text, and explain panels, sample sizes, units and
-  uncertainty measures in the legends where applicable. Use up to ten
-  Extended Data items for essential background that does not fit in the main
-  display items. [Formatting on acceptance in principle](https://www.nature.com/nathumbehav/submission-guidelines/aip-and-formatting), [Preparing your material](https://www.nature.com/nathumbehav/submission-guidelines/preparing-your-submission)
+- Use one consecutively numbered reference list with Nature-style citations.
+  For final formatting, assign numbers from the main text through Methods,
+  Data availability, tables, figure legends, boxes, and Extended Data in
+  that order. Number figures and tables in order and cite them in the text.
+  Explain panels, sample sizes, units, and uncertainty measures in the legends
+  where applicable. Use up to ten Extended Data items for essential background
+  beyond the main display items. [Formatting on acceptance in principle](https://www.nature.com/nathumbehav/submission-guidelines/aip-and-formatting), [Preparing your material](https://www.nature.com/nathumbehav/submission-guidelines/preparing-your-submission)
 - Put **Data availability** and then **Code availability** after Methods and
   before References. Identify the exact toolkit release or commit, profiles,
   calibration procedures, environment, and analysis code needed to reproduce
