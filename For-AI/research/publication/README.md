@@ -64,23 +64,18 @@ manuscript is ready. Guidelines checked 2026-11-30. [Content types](https://www.
 
 ### Public abstract preview and PDF
 
-- [The public preprint page](https://ppskit.com/preprint/) uses a single-column
-  preview up to 210 mm wide with a fluid layout on narrow screens. The one-page
-  preview combines an APA-style title and byline with the structured abstract
-  and keywords. Use A4 paper, one-inch print margins, and double-spaced abstract
-  text. The print layout uses run-in section labels to fit on one page.
-  Keep **Download PDF** at the upper right above the paper preview and out of
-  the printed content.
+- [The public preprint page](https://ppskit.com/preprint/) presents the full
+  paper in a single column up to 210 mm wide that reflows on narrow screens.
+  The A4 PDF uses one-inch margins, a title and structured abstract on the
+  first page, and numbered pages for the main text and references. Keep
+  **Download PDF** above the manuscript and out of the printed content.
   [APA abstract and keywords guide](https://apastyle.apa.org/instructional-aids/abstract-keywords-guide.pdf)
-- Update the public abstract in `website/preprint/index.html`. After changing
-  that text or its print layout, print the assembled page in Chromium to
-  `website/preprint/pps-kit-preview.pdf` using the CSS A4 page size and with
-  browser headers and footers off. Check that its selectable text matches the
-  public abstract, the paper measures 210 × 297 mm, and the layout reads
-  cleanly. The current working abstract remains public while the submission
-  abstract is prepared.
-- Publish only material cleared for the web. The download serves the abstract
-  PDF while the manuscript is in preparation. Once the full preprint is
-  approved for public release, place it at `website/preprint/pps-kit.pdf`
-  and verify the same button downloads that file on the deployed page.
+- Update the public manuscript in `website/preprint/index.html`. Print the
+  assembled page in Chromium using the CSS A4 page size with browser headers
+  and footers off. Use the complete output for `website/preprint/pps-kit.pdf`
+  and the first page for the legacy `website/preprint/pps-kit-preview.pdf`.
+  Check selectable text, dimensions, pagination, figures, tables, and links.
+- Publish only material cleared for the web. Verify the deployed **Download
+  PDF** button serves the full paper and the manuscript's public supplements
+  open from both the page and the PDF.
   [Preprint policy](https://www.nature.com/nathumbehav/editorial-policies/preprints-conference-proceedings)

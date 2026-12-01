@@ -1,0 +1,25 @@
+profile_id,source_doi,test_group,initial_profile_gate,outcome,evaluation_note
+roussel_2025_dynaspace_mobile_pps,10.3390/s25196072,eligible profile,passed,prepared,
+matsuda_2021_four_directions,10.1038/s41598-021-90784-5,eligible profile,passed,prepared,
+barumerli_2026_arm_movement_exp1,10.1038/s41598-026-36796-5,eligible profile,passed,prepared,
+barumerli_2026_arm_movement_exp2,10.1038/s41598-026-36796-5,eligible profile,passed,prepared,
+noel_2015_walking_full_body_action,10.1016/j.neuropsychologia.2014.08.030,eligible profile,passed,prepared,
+noel_2015_bodily_self,10.1016/j.cognition.2015.07.012,eligible profile,passed,prepared,
+noel_2015_bodily_self_back_space,10.1016/j.cognition.2015.07.012,eligible profile,passed,prepared,
+pfeiffer_2018_lateral_perihead_left_to_right,10.1111/ejn.13872,eligible profile,passed,prepared,
+biggio_2017_common_racket,10.1016/j.neuropsychologia.2017.07.018,eligible profile,passed,prepared,
+biggio_2017_no_racket,10.1016/j.neuropsychologia.2017.07.018,eligible profile,passed,prepared,
+biggio_2017_personal_racket,10.1016/j.neuropsychologia.2017.07.018,eligible profile,passed,prepared,
+canzoneri_2013_amputation_prosthesis,10.1038/srep02844,eligible profile,passed,prepared,
+canzoneri_2013_tool_use_reshaping,10.1007/s00221-013-3532-2,eligible profile,passed,prepared,
+tajadura_jimenez_2009_crossed_visual_deprivation,10.1016/j.neuropsychologia.2009.07.025,eligible profile,passed,prepared,
+tajadura_jimenez_2009_uncrossed_visual_deprivation,10.1016/j.neuropsychologia.2009.07.025,eligible profile,passed,prepared,
+canzoneri_2012_dynamic_sounds,10.1371/journal.pone.0044306,eligible profile,passed,prepared,
+tonelli_2019_echolocation,10.1007/s00221-019-05469-3,eligible profile,passed,prepared,
+galli_2015_wheelchair_full_body,10.3389/fpsyg.2015.00639,eligible profile,passed,prepared,
+lerner_2021_3d_audio_tactile_boundary,10.3389/frvir.2021.644214,eligible profile,passed,prepared,
+serino_2015_front_back_trunk_exp2,10.1038/srep18603,eligible profile,passed,failed,Audio generation exceeded the per-file or working-memory limit.
+serino_2015_peri_hand_exp3,10.1038/srep18603,eligible profile,passed,prepared,
+serino_2015_peri_trunk_exp1,10.1038/srep18603,eligible profile,passed,failed,Audio generation exceeded the per-file or working-memory limit.
+serino_2015_toolless_sync_training,10.3389/fnbeh.2015.00004,eligible profile,passed,prepared,
+ferri_2015_artificial_looming_valence,10.1016/j.neuropsychologia.2015.03.001,expected rejection,blocked,blocked,Required profile parameters missing.
