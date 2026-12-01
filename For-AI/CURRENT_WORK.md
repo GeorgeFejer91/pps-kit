@@ -4,15 +4,16 @@ Reviewed: 2026-11-12. Overall completion goal: **OPEN**.
 This file is the active checklist and handoff owner; replace state, do not append logs.
 
 **Preprint preview and annotated skeleton: VERIFIED LIVE (2026-12-01).**
-The [public preprint](https://ppskit.com/preprint/) shows the A4 abstract preview
-and links to the [annotated manuscript skeleton](https://ppskit.com/preprint/#manuscript-skeleton).
+The [public preprint](https://ppskit.com/preprint/) displays the approved
+293-word structured abstract at A4 width and links to the
+[annotated manuscript skeleton](https://ppskit.com/preprint/#manuscript-skeleton).
 The skeleton identifies a *Behavior Research Methods* Tutorial as a proposed
-format. **Download PDF** serves the one-page abstract.
-[Pages run 46643781081](https://github.com/GeorgeFejer91/pps-kit/actions/runs/46643781081)
-deployed `c114978`. The canonical builds and three Pages assembly tests passed.
-Local Chromium verified keyboard navigation, 320–1920 CSS px reflow, and
-enlarged text with spacing. Live desktop and mobile checks confirmed the
-outline and matched the staged HTML and PDF byte for byte.
+format. **Download PDF** serves the matching one-page A4 abstract.
+[Pages run 46696592303](https://github.com/GeorgeFejer91/pps-kit/actions/runs/46696592303)
+deployed `7ea5631`. The canonical builds and three Pages assembly tests passed.
+Local Chromium checked reflow from 320 to 1440 CSS pixels and enlarged text
+with spacing. Live Chromium verified the four sections, the skeleton link,
+and the PDF download against the checked output.
 The [formatting rules](research/publication/README.md#preprint-formatting-rules)
 document the *Nature Human Behaviour* Resource submission model and its
 150-word abstract target. Confirm the venue before formatting the submission.
