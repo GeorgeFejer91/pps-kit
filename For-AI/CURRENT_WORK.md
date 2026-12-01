@@ -9,10 +9,11 @@ The [public preprint](https://ppskit.com/preprint/) displays the approved
 [annotated manuscript skeleton](https://ppskit.com/preprint/#manuscript-skeleton).
 The skeleton identifies a *Behavior Research Methods* Tutorial as a proposed
 format. **Download PDF** serves the matching one-page A4 abstract.
-[Pages run 46696592303](https://github.com/GeorgeFejer91/pps-kit/actions/runs/46696592303)
-deployed `7ea5631`. The canonical builds and three Pages assembly tests passed.
+[Pages run 46697332133](https://github.com/GeorgeFejer91/pps-kit/actions/runs/46697332133)
+deployed the revised title in `f31f9a7`. The canonical builds and three Pages
+assembly tests passed.
 Local Chromium checked reflow from 320 to 1440 CSS pixels and enlarged text
-with spacing. Live Chromium verified the four sections, the skeleton link,
+with spacing. Live Chromium verified the title, four sections, skeleton link,
 and the PDF download against the checked output.
 The [formatting rules](research/publication/README.md#preprint-formatting-rules)
 document the *Nature Human Behaviour* Resource submission model and its
