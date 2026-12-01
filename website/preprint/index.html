@@ -61,6 +61,7 @@
     h2 { margin: 1.25rem 0 0; font-size: 1.0625rem; line-height: 2; }
     p { margin: 0; font-size: 1.0625rem; line-height: 2; }
     #manuscript-status { color: var(--muted); font-size: 0.875rem; }
+    .abstract-body h3 { margin: 0.75rem 0 0; font-size: 1.0625rem; line-height: 1.5; }
     .keywords { text-indent: 0.5in; }
     .manuscript-skeleton { margin-top: 1rem; min-height: 0; }
     .manuscript-skeleton h2 { margin-top: 0; }
@@ -78,11 +79,16 @@
       :root { color-scheme: light; }
       header, .paper-actions, .manuscript-skeleton { display: none; }
       main { width: auto; margin: 0; }
-      article { padding: 0; border: 0; background: white; box-shadow: none; }
+      article { padding: 0; border: 0; background: white; box-shadow: none; font-family: Calibri, Arial, sans-serif; }
       article a { color: inherit; }
       h1, h2, p { font-size: 11pt; line-height: 2; }
-      h1 { margin-bottom: 0.5rem; }
-      h2 { margin-top: 0.5rem; break-after: avoid; }
+      h1 { margin-bottom: 0.25rem; line-height: 1.35; }
+      h2 { margin-top: 0.25rem; break-after: avoid; }
+      .paper-byline, #manuscript-status { line-height: 1.35; }
+      .abstract-body section { margin-top: 0.25rem; font-size: 11pt; line-height: 2; }
+      .abstract-body h3, .abstract-body p { display: inline; font: inherit; }
+      .abstract-body h3 { margin: 0 0.25em 0 0; font-weight: bold; }
+      .keywords { line-height: 1.5; }
       p { orphans: 3; widows: 3; }
       #manuscript-status { color: #444; }
     }
@@ -113,7 +119,24 @@
       </p>
       <p id="manuscript-status">Manuscript in preparation.</p>
       <h2 id="abstract">Abstract</h2>
-      <p>Peripersonal space (PPS) is the region immediately surrounding the body, where multisensory stimuli are preferentially integrated for action. In audio-tactile studies, researchers estimate the extent of PPS by measuring how quickly people respond to touch as an approaching sound signals impending contact. Published protocols vary in the sounds they use, how they simulate approach, when they deliver touch, and which baseline they use. Some shift playback between near and far loudspeakers, while others use headphones to simulate approach by increasing volume or reproducing spatial cues at each ear. Researchers still debate whether tactile reaction times show the expected sigmoidal transition or vary linearly or logarithmically with sound distance. This variation matters because PPS estimates are sensitive to the experimental context. Without standardized procedures for administering the task and documenting its analysis, a replication can change several conditions at once. Original sound files and generation scripts are often unavailable, and reconstructing a sound can change both its apparent motion and how threatening it seems. We review these methodological choices and introduce the Peripersonal Space Toolkit, or PPS Kit (<a href="https://ppskit.com/">https://ppskit.com/</a>), open-source software for reviewing, replicating, and designing audio-tactile experiments. A methods matrix links published design choices to settings researchers can inspect and vary in a graphical interface. Researchers can preview stimuli, reconstruct documented protocols, and design their own experiments. Sharing sound files, generation settings, and trial schedules allows laboratories to reproduce a protocol and investigate how individual design choices shape the measured relationship between sound and touch.</p>
+      <div class="abstract-body">
+        <section>
+          <h3>Introduction</h3>
+          <p>Peripersonal space (PPS) is the region immediately surrounding the body, where multisensory stimuli are preferentially integrated for action. In audio-tactile studies, researchers estimate the extent of PPS from reaction times to touch as an approaching sound signals impending contact. Studies vary in how they simulate approach, time tactile cues, and choose baseline conditions. Researchers still debate whether reaction times follow a sigmoidal function of sound distance or vary linearly or logarithmically. Because these responses depend on experimental context, differences in task administration and analysis complicate comparison and replication.</p>
+        </section>
+        <section>
+          <h3>Methods</h3>
+          <p>We conducted a scoping review of 94 publication records and charted design choices across 194 experiment records. We reported the review according to PRISMA-ScR and used its findings to build a methods matrix that maps published designs to settings in the Peripersonal Space Toolkit (PPS Kit; <a href="https://ppskit.com/">https://ppskit.com/</a>). We evaluated the workflow by preparing experiment packages from profiles based on published protocols.</p>
+        </section>
+        <section>
+          <h3>Results</h3>
+          <p>We developed PPS Kit, open-source software for exploring, replicating, designing, and running audio-tactile experiments in a single workflow. Researchers can preview published designs and stimuli, then use an editable experiment profile to reconstruct a protocol or design a new one. PPS Kit generates stimuli and trial schedules from the profile, presents trials, and records responses.</p>
+        </section>
+        <section>
+          <h3>Discussion</h3>
+          <p>A shared experiment profile lets laboratories reproduce a procedure or vary a single feature while holding the others constant. For example, researchers can compare different simulations of sound approach while keeping tactile timing and the baseline condition fixed. Sharing stimuli, generation settings, and trial schedules supports reproducible comparisons across laboratories and systematic tests of how experimental choices shape measures of peripersonal space. By offering a researcher-centered interface that makes experiment design and administration easier, more standardized, and more replicable, PPS Kit supports research on the embodied representation of space.</p>
+        </section>
+      </div>
       <p class="keywords"><em>Keywords:</em> peripersonal space, audio-tactile integration, looming sounds, experimental methods, reproducibility</p>
     </article>
     <article class="manuscript-skeleton" aria-labelledby="manuscript-skeleton">

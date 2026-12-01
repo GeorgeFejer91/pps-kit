@@ -66,8 +66,9 @@ manuscript is ready. Guidelines checked 2026-11-30. [Content types](https://www.
 
 - [The public preprint page](https://ppskit.com/preprint/) uses a single-column
   preview up to 210 mm wide with a fluid layout on narrow screens. The one-page
-  preview combines an APA-style title and byline with the abstract and keywords.
-  Use A4 paper, one-inch print margins, and double-spaced abstract text.
+  preview combines an APA-style title and byline with the structured abstract
+  and keywords. Use A4 paper, one-inch print margins, and double-spaced abstract
+  text. The print layout uses run-in section labels to fit on one page.
   Keep **Download PDF** at the upper right above the paper preview and out of
   the printed content.
   [APA abstract and keywords guide](https://apastyle.apa.org/instructional-aids/abstract-keywords-guide.pdf)
