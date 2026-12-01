@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Preprint | Peripersonal Space Toolkit</title>
+  <meta name="author" content="George Fejer">
   <meta name="description" content="Abstract and publication status of the methods paper accompanying the Peripersonal Space Toolkit.">
   <link rel="canonical" href="https://ppskit.com/preprint/">
   <link rel="icon" type="image/png" href="../app/pps_toolkit_icon.png">
@@ -42,7 +43,7 @@
     .pdf-download:hover { background: var(--surface-2); text-decoration: underline; }
     .pdf-download[data-pretext-result="no-fit"] { overflow-wrap: anywhere; }
     article {
-      padding: clamp(1rem, 6vw, 22mm);
+      padding: clamp(1rem, 6vw, 1in);
       border: 1px solid var(--line);
       background: var(--surface);
       box-shadow: 0 2px 8px rgb(0 0 0 / 0.08);
@@ -53,23 +54,25 @@
     }
     a { color: var(--primary); text-underline-offset: 0.17em; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-    h1 { font: 700 clamp(1.625rem, 1.4rem + 1vw, 2.25rem)/1.15 Arial, sans-serif; margin: 0 0 0.625rem; }
-    h2 { margin: 1.5rem 0 0.5rem; font: 700 1.125rem/1.3 Arial, sans-serif; }
-    p { margin: 0 0 0.875rem; font-size: 1.0625rem; line-height: 1.55; }
-    #manuscript-status { margin: 0; color: var(--muted); font: 0.875rem/1.4 Arial, sans-serif; }
-    .keywords { margin: 1.25rem 0 0; border-top: 1px solid var(--line); padding-top: 0.75rem; }
-    @page { size: A4; margin: 22mm; }
+    h1, h2, .paper-byline, #manuscript-status { text-align: center; }
+    h1 { margin: 0 0 1rem; font-size: clamp(1.375rem, 1.25rem + 0.8vw, 1.75rem); line-height: 1.3; }
+    h2 { margin: 1.25rem 0 0; font-size: 1.0625rem; line-height: 2; }
+    p { margin: 0; font-size: 1.0625rem; line-height: 2; }
+    #manuscript-status { color: var(--muted); font-size: 0.875rem; }
+    .keywords { text-indent: 0.5in; }
+    @page { size: A4; margin: 1in; }
     @media print {
       body { background: white; color: black; }
       :root { color-scheme: light; }
       header, .paper-actions { display: none; }
       main { width: auto; margin: 0; }
       article { padding: 0; border: 0; background: white; box-shadow: none; }
-      h1 { font-size: 22pt; }
-      h2 { font-size: 12pt; break-after: avoid; }
-      p { font-size: 11pt; orphans: 3; widows: 3; }
+      article a { color: inherit; }
+      h1, h2, p { font-size: 11pt; line-height: 2; }
+      h1 { margin-bottom: 0.5rem; }
+      h2 { margin-top: 0.5rem; break-after: avoid; }
+      p { orphans: 3; widows: 3; }
       #manuscript-status { color: #444; }
-      .keywords { border-color: #aaa; }
     }
   </style>
 </head>
@@ -88,11 +91,17 @@
       <a class="pdf-download" href="pps-kit-preview.pdf" download aria-label="Download PDF of the abstract" data-pretext>Download PDF</a>
     </div>
     <article aria-labelledby="paper-title">
-      <h1 id="paper-title">PPS Kit for designing and sharing audio-tactile peripersonal-space experiments</h1>
+      <h1 id="paper-title">PPS Kit for Designing and Sharing Audio-Tactile Peripersonal-Space Experiments</h1>
+      <p class="paper-byline">
+        George Fejer<br>
+        Max Planck Institute for Human Development, Berlin, Germany<br>
+        University of Konstanz, Konstanz, Germany<br>
+        <a href="https://orcid.org/0000-0002-4904-5504">ORCID 0000-0002-4904-5504</a>
+      </p>
       <p id="manuscript-status">Manuscript in preparation.</p>
       <h2>Abstract</h2>
       <p>Peripersonal space (PPS) is the region immediately surrounding the body, where multisensory stimuli are preferentially integrated for action. In audio-tactile studies, researchers estimate the extent of PPS by measuring how quickly people respond to touch as an approaching sound signals impending contact. Published protocols vary in the sounds they use, how they simulate approach, when they deliver touch, and which baseline they use. Some shift playback between near and far loudspeakers, while others use headphones to simulate approach by increasing volume or reproducing spatial cues at each ear. Researchers still debate whether tactile reaction times show the expected sigmoidal transition or vary linearly or logarithmically with sound distance. This variation matters because PPS estimates are sensitive to the experimental context. Without standardized procedures for administering the task and documenting its analysis, a replication can change several conditions at once. Original sound files and generation scripts are often unavailable, and reconstructing a sound can change both its apparent motion and how threatening it seems. We review these methodological choices and introduce the Peripersonal Space Toolkit, or PPS Kit (<a href="https://ppskit.com/">https://ppskit.com/</a>), open-source software for reviewing, replicating, and designing audio-tactile experiments. A methods matrix links published design choices to settings researchers can inspect and vary in a graphical interface. Researchers can preview stimuli, reconstruct documented protocols, and design their own experiments. Sharing sound files, generation settings, and trial schedules allows laboratories to reproduce a protocol and investigate how individual design choices shape the measured relationship between sound and touch.</p>
-      <p class="keywords"><strong>Keywords</strong> · peripersonal space, audio-tactile integration, looming sounds, experimental methods, reproducibility</p>
+      <p class="keywords"><em>Keywords:</em> peripersonal space, audio-tactile integration, looming sounds, experimental methods, reproducibility</p>
     </article>
   </main>
 </body>
