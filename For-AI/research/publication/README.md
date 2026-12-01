@@ -22,10 +22,11 @@ unlicensed third-party assets here.
 
 ## Preprint formatting rules
 
-Use *Nature Human Behaviour*'s **Resource** format as the working model for
-the PPS Kit methods paper. The journal lists broadly useful research tools
-under Resource. Confirm the submission category and current rules when the
-manuscript is ready. Guidelines checked 2026-11-30. [Content types](https://www.nature.com/nathumbehav/content)
+All agents working on the PPS Kit preprint must read these rules before
+drafting, editing, reviewing, or exporting it. Use *Nature Human Behaviour*'s
+**Resource** format for the journal manuscript. The journal lists broadly
+useful research tools under Resource. Recheck the journal's current
+requirements before submission. Guidelines checked 2026-11-30. [Content types](https://www.nature.com/nathumbehav/content)
 
 ### Manuscript for submission
 
@@ -62,7 +63,16 @@ manuscript is ready. Guidelines checked 2026-11-30. [Content types](https://www.
   TeX/LaTeX and follow the final figure and reference instructions.
   [Initial formatting](https://www.nature.com/nathumbehav/submission-guidelines/initial-formatting), [Formatting on acceptance in principle](https://www.nature.com/nathumbehav/submission-guidelines/aip-and-formatting)
 
-### Public abstract preview and PDF
+### Formatting checks before handoff
+
+For a manuscript revision, verify the limits and formatting affected by the
+change. Before calling the manuscript submission-ready, check the abstract
+and main-text word counts, display-item counts, section order, references,
+and availability statements against the rules above. Record any unmet item
+as pending in the manuscript checklist. For public HTML or PDF revisions,
+check the A4 layout and the published download using the rules below.
+
+### Public preprint and PDF
 
 - [The public preprint page](https://ppskit.com/preprint/) presents the full
   paper in a single column up to 210 mm wide that reflows on narrow screens.

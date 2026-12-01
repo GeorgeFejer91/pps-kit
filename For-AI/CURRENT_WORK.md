@@ -11,7 +11,10 @@ abstract, full paper, figure, table, references, and supporting files.
 deployed `9fa7387`. Canonical builds and Pages assembly tests passed. Local
 Chromium verified 320–1440 CSS px reflow and enlarged text. Live Chromium
 verified manuscript text, the PDF download, and all seven public supplements.
-Confirm the journal venue and its format before preparing the submission.
+The [preprint formatting rules](research/publication/README.md#preprint-formatting-rules)
+are required reading for preprint work. Apply the *Nature Human Behaviour*
+Resource format to the next submission draft and verify the word counts,
+structure, references, and availability statements before handoff.
 
 - **Goal:** deliver the [standalone study preview PWA and offline Planner +
   Runner suite](evolving_goals.md#2026-11-10--two-ways-to-use-pps-kit), with the

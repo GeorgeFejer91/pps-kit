@@ -5,6 +5,13 @@ Read [For-AI/README.md](For-AI/README.md) and
 Do not load the entire memory archive. PPS Kit's primary purpose is creating
 and replicating research-grade peripersonal-space experiments.
 
+For every preprint task, read and apply the
+[preprint formatting rules](For-AI/research/publication/README.md#preprint-formatting-rules)
+before drafting, editing, reviewing, or exporting the manuscript. Use
+*Nature Human Behaviour*'s **Resource** format for the journal submission
+and check the applicable rules before handoff. Follow the same guide for
+edits to the public HTML and A4 PDF.
+
 Use Ponytail/YAGNI: reuse existing code, add only what the task needs, and retain
 scientific validation, calibration, accessibility, privacy, and safety boundaries.
 [For-AI/SKILLS.md](For-AI/SKILLS.md) maps skills to actual tasks.
