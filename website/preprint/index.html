@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light dark">
   <title>Preprint | Peripersonal Space Toolkit</title>
   <meta name="author" content="George Fejer">
-  <meta name="description" content="Abstract and publication status of the methods paper accompanying the Peripersonal Space Toolkit.">
+  <meta name="description" content="Abstract and annotated manuscript skeleton of the methods paper accompanying the Peripersonal Space Toolkit.">
   <link rel="canonical" href="https://ppskit.com/preprint/">
   <link rel="icon" type="image/png" href="../app/pps_toolkit_icon.png">
   <link rel="stylesheet" href="../assets/style.css">
@@ -24,10 +24,12 @@
     }
     .paper-actions {
       display: flex;
+      flex-wrap: wrap;
       justify-content: flex-end;
+      gap: 0.5rem;
       margin-bottom: 0.625rem;
     }
-    .pdf-download {
+    .paper-actions a {
       display: grid;
       place-items: center;
       min-width: 0;
@@ -40,8 +42,8 @@
       text-align: center;
       text-decoration: none;
     }
-    .pdf-download:hover { background: var(--surface-2); text-decoration: underline; }
-    .pdf-download[data-pretext-result="no-fit"] { overflow-wrap: anywhere; }
+    .paper-actions a:hover { background: var(--surface-2); text-decoration: underline; }
+    .paper-actions a[data-pretext-result="no-fit"] { overflow-wrap: anywhere; }
     article {
       padding: clamp(1rem, 6vw, 1in);
       border: 1px solid var(--line);
@@ -60,11 +62,21 @@
     p { margin: 0; font-size: 1.0625rem; line-height: 2; }
     #manuscript-status { color: var(--muted); font-size: 0.875rem; }
     .keywords { text-indent: 0.5in; }
+    .manuscript-skeleton { margin-top: 1rem; min-height: 0; }
+    .manuscript-skeleton h2 { margin-top: 0; }
+    .manuscript-skeleton h3 { margin: 1.5rem 0 0.5rem; }
+    .manuscript-skeleton h4 { margin: 1rem 0 0.375rem; }
+    .manuscript-skeleton p, .manuscript-skeleton li { margin-bottom: 0.5rem; line-height: 1.65; }
+    .manuscript-skeleton ol { padding-inline-start: 1.5rem; }
+    .table-scroll { overflow-x: auto; }
+    .table-scroll:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .table-scroll table { width: 100%; min-width: 32rem; border-collapse: collapse; }
+    .table-scroll :is(th, td) { border: 1px solid var(--line); padding: 0.5rem; text-align: left; vertical-align: top; }
     @page { size: A4; margin: 1in; }
     @media print {
       body { background: white; color: black; }
       :root { color-scheme: light; }
-      header, .paper-actions { display: none; }
+      header, .paper-actions, .manuscript-skeleton { display: none; }
       main { width: auto; margin: 0; }
       article { padding: 0; border: 0; background: white; box-shadow: none; }
       article a { color: inherit; }
@@ -88,6 +100,7 @@
   </header>
   <main>
     <div class="paper-actions">
+      <a href="#manuscript-skeleton" data-pretext>Read manuscript skeleton</a>
       <a class="pdf-download" href="pps-kit-preview.pdf" download aria-label="Download PDF of the abstract" data-pretext>Download PDF</a>
     </div>
     <article aria-labelledby="paper-title">
@@ -99,9 +112,101 @@
         <a href="https://orcid.org/0000-0002-4904-5504">ORCID 0000-0002-4904-5504</a>
       </p>
       <p id="manuscript-status">Manuscript in preparation.</p>
-      <h2>Abstract</h2>
+      <h2 id="abstract">Abstract</h2>
       <p>Peripersonal space (PPS) is the region immediately surrounding the body, where multisensory stimuli are preferentially integrated for action. In audio-tactile studies, researchers estimate the extent of PPS by measuring how quickly people respond to touch as an approaching sound signals impending contact. Published protocols vary in the sounds they use, how they simulate approach, when they deliver touch, and which baseline they use. Some shift playback between near and far loudspeakers, while others use headphones to simulate approach by increasing volume or reproducing spatial cues at each ear. Researchers still debate whether tactile reaction times show the expected sigmoidal transition or vary linearly or logarithmically with sound distance. This variation matters because PPS estimates are sensitive to the experimental context. Without standardized procedures for administering the task and documenting its analysis, a replication can change several conditions at once. Original sound files and generation scripts are often unavailable, and reconstructing a sound can change both its apparent motion and how threatening it seems. We review these methodological choices and introduce the Peripersonal Space Toolkit, or PPS Kit (<a href="https://ppskit.com/">https://ppskit.com/</a>), open-source software for reviewing, replicating, and designing audio-tactile experiments. A methods matrix links published design choices to settings researchers can inspect and vary in a graphical interface. Researchers can preview stimuli, reconstruct documented protocols, and design their own experiments. Sharing sound files, generation settings, and trial schedules allows laboratories to reproduce a protocol and investigate how individual design choices shape the measured relationship between sound and touch.</p>
       <p class="keywords"><em>Keywords:</em> peripersonal space, audio-tactile integration, looming sounds, experimental methods, reproducibility</p>
+    </article>
+    <article class="manuscript-skeleton" aria-labelledby="manuscript-skeleton">
+      <!-- Manuscript draft source: pps-kit-paper bc9b03b. -->
+      <h2 id="manuscript-skeleton" tabindex="-1">Manuscript skeleton</h2>
+      <p>Annotated working outline for a proposed <em>Behavior Research Methods</em> tutorial.</p>
+      <h3>Title page</h3>
+      <p>[Add each author’s confirmed affiliations and ORCID. Add the corresponding author’s postal address, telephone number, and email.]</p>
+      <h3>Abstract</h3>
+      <p>[Use the approved <a href="#abstract">working abstract</a> as the starting text. After drafting the paper, align the description of the worked example and evaluation with the evidence actually reported. Limit the final abstract to 250 words.]</p>
+      <p><strong>Keywords</strong> · peripersonal space, audio-tactile integration, looming sounds, experimental methods, reproducibility</p>
+      <h3>Introduction</h3>
+      <p>[Introduce the inference behind the task. Explain how reaction time to touch is used to study the effect of sound distance and why sound onset, perceived approach, and anticipation matter for interpreting the response. Cite the published paradigm and work that examines its methodological assumptions.]</p>
+      <p>[Identify the comparison problem. Give one short, sourced example of how a change in the sound, tactile delay, or baseline alters the meaning of a reaction-time comparison. State what is difficult to recover from published methods when a lab reconstructs a task.]</p>
+      <p>[State the contribution and scope. Introduce the comparison of published protocol choices, the PPS Kit profile as a shareable record of those choices, and the worked example that connects the record to an executable task.]</p>
+      <h3>Design choices in published studies</h3>
+      <h4>Scope of the methodological overview</h4>
+      <p>[Describe the kinds of audio-tactile PPS studies included, how the studies were selected, and the date through which sources were checked. Report how Methods sections, supplements, and shared materials were used to extract parameters.]</p>
+      <h4>Sound and simulated distance</h4>
+      <p>[Compare relevant studies that alter sound level or source location. Identify the sound source, envelope or trajectory, distance cues, rendering or playback, and any check of perceived location or motion. Explain how these details affect the comparison across protocols.]</p>
+      <h4>Tactile timing and delivery</h4>
+      <p>[Compare when and where tactile targets are delivered. Define stimulus onset asynchrony (SOA) and the reference event used to measure it. Record the tactile site, device, timing values, and calibration where reported. Explain what happens to the interpretation when time since sound onset and simulated distance vary together.]</p>
+      <h4>Control trials and reaction-time analysis</h4>
+      <p>[Explain what tactile-only, fixed-distance, or auditory-only trials establish in the studies that use them. Compare any baseline correction, reaction-time trial exclusions, and fitted functions that bear on interpretation. Describe the data and model assumptions required for a boundary estimate.]</p>
+      <p><strong>Table 1. Design choices in published audio-tactile PPS protocols</strong></p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Methods comparison table">
+      <table>
+      <thead>
+      <tr>
+      <th>Study and experiment</th>
+      <th>Design choice</th>
+      <th>Reported implementation</th>
+      <th>PPS Kit setting or material</th>
+      <th>Unreported detail or substitution</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>[Primary citation and Methods locator]</td>
+      <td>[Decision]</td>
+      <td>[Value, units, and procedure]</td>
+      <td>[Profile field or output]</td>
+      <td>[Detail and consequence]</td>
+      </tr>
+      </tbody>
+      </table>
+      </div>
+      <h3>Representing a protocol in PPS Kit</h3>
+      <p>[Describe what a profile records for the selected release. Use one concrete field from Table 1 to show the relationship between the source method, the saved parameter, and the generated stimulus or trial schedule. Distinguish reported values, user choices, and defaults in the example.]</p>
+      <p>[Describe the handoff from the Designer to the Experiment Runner. Name the relevant inputs and outputs, and explain which files allow a reader to inspect the prepared conditions, event records, and responses. Record the release, platform, and any required apparatus alongside the procedure.]</p>
+      <p><strong>Figure 1. From a published protocol to recorded events and responses</strong></p>
+      <p>[Insert an original schematic showing a design decision entering the profile, the generated audio and trial schedule, and the resulting Runner outputs. Identify the handoff and connect file labels to the tutorial steps.]</p>
+      <h3>Worked example</h3>
+      <h4>Source protocol and prerequisites</h4>
+      <p>[The proposed example is the dynamic-sound profile based on Canzoneri et al. (2012). Confirm the profile and software revision. Document which parameters came from the paper and which were reconstructed. Check whether the sound envelope, response device, and tactile calibration can be reproduced with the available materials and equipment.]</p>
+      <h4>Prepare and inspect the experiment</h4>
+      <ol>
+      <li>[Identify the release and profile. Give the import or selection steps and the expected profile identifier.]</li>
+      <li>[Generate or load the audio and produce the trial schedule. Show where the reader can inspect one target trial and its control.]</li>
+      <li>[Prepare the exercise for the Runner and perform the documented dry run. Show how to recognize the expected event and response files. Label any simulated output.]</li>
+      </ol>
+      <h4>Change one design choice</h4>
+      <p>[Select one change, such as a tactile delay or a baseline condition. Identify the modified field and the design choices held constant. Show the relevant lines of the resulting trial schedule and explain which reaction-time comparison the revised design supports.]</p>
+      <p><strong>Figure 2. Trial timeline for the worked example</strong></p>
+      <p>[Insert a timeline with sound onset, tactile timing, response window, and the corresponding control. Label the timing units and distinguish scheduled events from measured device output wherever both are shown.]</p>
+      <h3>Software evaluation</h3>
+      <h4>Procedure and pass criteria</h4>
+      <p>[Specify the tested release or commit, operating environment, profiles, and rerun instructions. Define how a prepared profile, a successful Runner handoff, and an expected validation failure were recognized in the outputs.]</p>
+      <h4>Observed results</h4>
+      <p>[Report results from the selected release. Insert the number and identity of cases tested, the observed passes and failures, and the artifact that verifies each result. Describe each failure or missing field that affected an example.]</p>
+      <p>[If reporting apparatus measurements, provide the setup, measurement method, and uncertainty. If reporting participant results, add study methods, approvals, analysis, and results sections appropriate to that evidence.]</p>
+      <h3>Discussion</h3>
+      <p>[Return to the comparability problem. Explain which protocol differences the worked example makes inspectable and what the reader can infer from the software evaluation.]</p>
+      <p>[Discuss where the interpretation depends on unavailable original stimuli, the local audio or tactile setup, perceived distance, or analysis choices. Identify the checks a reader needs when changing apparatus or rerunning the protocol at another site.]</p>
+      <h3>Conclusion</h3>
+      <p>[State what the reader can now do with a shared profile, its stimuli, and its trial schedule. Tie that claim to the demonstrated workflow and the conditions under which it was checked.]</p>
+      <h3>Acknowledgments</h3>
+      <p>[Acknowledge contributors and facilities with permission. Add grant or institutional support details where appropriate.]</p>
+      <h3>Declarations</h3>
+      <p><strong>Funding</strong> · [Funder names and grant identifiers, or applicable no-funding statement.]</p>
+      <p><strong>Competing interests</strong> · [Disclosure approved by all authors.]</p>
+      <p><strong>Ethics approval</strong> · [Review board and approval number, exemption, or applicable statement.]</p>
+      <p><strong>Consent to participate</strong> · [Consent procedure or applicable statement.]</p>
+      <p><strong>Consent for publication</strong> · [Consent status or applicable statement.]</p>
+      <p><strong>Availability of data and materials</strong> · [Archive links for the profile, stimuli or generation settings, trial schedule, and example outputs. State whether data were generated or analyzed, and document any access conditions.]</p>
+      <p><strong>Code availability</strong> · [Versioned software and analysis code links, plus license information where relevant.]</p>
+      <p><strong>Author contributions</strong> · [Agreed contributions for each author.]</p>
+      <h3>Open Practices Statement</h3>
+      <p>[Summarize what can be accessed and where. Include persistent links to the artifacts supporting the reported results and state whether any work was preregistered. Explain any limits on access.]</p>
+      <h3>References</h3>
+      <p>[Insert APA 7 references for the original studies, software and dependencies cited in the text, and relevant archived materials. Verify every in-text citation against this list. Drafting starting points include <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3460958/">Canzoneri et al. (2012)</a> and <a href="https://link.springer.com/article/10.1007/s00221-020-05771-5">Holmes et al. (2020)</a>.]</p>
+      <h3>Supplementary materials</h3>
+      <p>[Provide a short inventory with repository links. Include the expanded methods matrix, the worked-example profile and outputs, rerun instructions, and any release-specific evaluation logs suitable for sharing.]</p>
     </article>
   </main>
 </body>
