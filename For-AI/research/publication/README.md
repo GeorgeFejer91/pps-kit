@@ -65,12 +65,16 @@ requirements before submission. Guidelines checked 2026-11-30. [Content types](h
 
 ### Formatting checks before handoff
 
-For a manuscript revision, verify the limits and formatting affected by the
-change. Before calling the manuscript submission-ready, check the abstract
-and main-text word counts, display-item counts, section order, references,
-and availability statements against the rules above. Record any unmet item
-as pending in the manuscript checklist. For public HTML or PDF revisions,
-check the A4 layout and the published download using the rules below.
+Run the [Resource format gate](https://github.com/GeorgeFejer91/pps-kit-paper/blob/main/for-ai/VERIFICATION.md#submission-checks)
+after editing the submission manuscript and before any submission-ready
+export. From the companion manuscript checkout, run
+`python for-ai/scripts/check_resource_format.py manuscript.md`. A nonzero
+exit blocks submission-ready status. GitHub Actions runs the same check for
+changes to the tracked submission manuscript.
+
+Review the rendered submission against the publisher's requirements and
+record unmet items in the manuscript checklist. For public HTML or PDF
+revisions, check the A4 layout and download using the rules below.
 
 ### Public preprint and PDF
 

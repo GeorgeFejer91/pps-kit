@@ -12,9 +12,13 @@ deployed `9fa7387`. Canonical builds and Pages assembly tests passed. Local
 Chromium verified 320–1440 CSS px reflow and enlarged text. Live Chromium
 verified manuscript text, the PDF download, and all seven public supplements.
 The [preprint formatting rules](research/publication/README.md#preprint-formatting-rules)
-are required reading for preprint work. Apply the *Nature Human Behaviour*
-Resource format to the next submission draft and verify the word counts,
-structure, references, and availability statements before handoff.
+require the *Nature Human Behaviour* Resource gate before submission-ready
+handoff. The private manuscript repository's format-check
+[workflow run 46739706419](https://github.com/GeorgeFejer91/pps-kit-paper/actions/runs/46739706419)
+passed its five tests on `33cd0a6`. The current local manuscript passes the
+word, display-item and section checks. Its author–date citations and
+unnumbered bibliography block submission-ready status. Convert them to
+consecutively numbered citations and references, then rerun the gate.
 
 - **Goal:** deliver the [standalone study preview PWA and offline Planner +
   Runner suite](evolving_goals.md#2026-11-10--two-ways-to-use-pps-kit), with the
