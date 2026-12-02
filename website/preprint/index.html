@@ -78,6 +78,9 @@
     .table-scroll:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
     .table-scroll table { width: 100%; min-width: 32rem; border-collapse: collapse; }
     .table-scroll :is(th, td) { border: 1px solid var(--line); padding: 0.5rem; text-align: left; vertical-align: top; }
+    @media screen {
+      :root { scrollbar-gutter: stable both-edges; }
+    }
     @page {
       size: A4;
       margin: 1in;
