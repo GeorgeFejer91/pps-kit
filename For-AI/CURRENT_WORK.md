@@ -3,7 +3,7 @@
 Reviewed: 2026-11-12. Overall completion goal: **OPEN**.
 This file is the active checklist and handoff owner; replace state, do not append logs.
 
-**Full PPS Kit preprint: VERIFIED LIVE (2026-12-01).**
+**Full PPS Kit preprint: VERIFIED LIVE (2026-12-02).**
 The [public preprint](https://ppskit.com/preprint/) presents the structured
 abstract, full paper, figure, table, references, and supporting files.
 **Download PDF** serves the 24-page A4 manuscript.
@@ -11,6 +11,11 @@ abstract, full paper, figure, table, references, and supporting files.
 deployed `9fa7387`. Canonical builds and Pages assembly tests passed. Local
 Chromium verified 320–1440 CSS px reflow and enlarged text. Live Chromium
 verified manuscript text, the PDF download, and all seven public supplements.
+The manuscript and its actions now stay centered horizontally with both
+classic and overlay scrollbars.
+[Pages run 46862008590](https://github.com/GeorgeFejer91/pps-kit/actions/runs/46862008590)
+deployed `3a71e9f`. Local Chromium and live Edge verified 320–3840 CSS px,
+200% text with spacing, keyboard access to the manuscript, and the A4 download.
 The [preprint formatting rules](research/publication/README.md#preprint-formatting-rules)
 require the *Nature Human Behaviour* Resource gate before submission-ready
 handoff. The private manuscript uses 36 consecutively numbered references
