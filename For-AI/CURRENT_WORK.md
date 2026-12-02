@@ -256,10 +256,14 @@ author and release metadata, declarations, and the final rendered files.
   journal and conference drafts, with the profile-preparation result traced to
   the recorded software evaluation. Select a venue and recheck that result
   on the software revision the submission will cite.
-- **Publication archive:** original PDFs and working extraction protocols
-  have a separate private home. The current Pages assembly tests pass, and the
-  component manifests exclude `For-AI/` and local research artifacts. Continue
-  paper acquisition from the archive's DOI inventory. No release was rebuilt.
+- **Publication archive (2026-12-02):** all 94 main PDFs matched the private
+  archive's recorded size, page count, and SHA-256. This includes 21 copies in
+  authorized local storage. Fourteen archived PDFs were restored to readable
+  private storage from the verified Git baseline. The archive's [screening
+  checkpoint](https://github.com/GeorgeFejer91/pps-kit-publications/commit/11082e0c42aec014a11d77e26bd44c0db403618d)
+  preserves Chiarella et al.'s official conference abstract. Screening leads,
+  cited editions, and exact supplements remain open. Resume from the private
+  source-gap handoff after eligible institutional sign-in.
 
 ## Domain migration — 2026-11-10
 
