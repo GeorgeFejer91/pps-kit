@@ -256,14 +256,15 @@ author and release metadata, declarations, and the final rendered files.
   journal and conference drafts, with the profile-preparation result traced to
   the recorded software evaluation. Select a venue and recheck that result
   on the software revision the submission will cite.
-- **Publication archive (2026-12-02):** all 94 main PDFs matched the private
+- **Publication archive (2026-12-09):** all 94 main PDFs matched the private
   archive's recorded size, page count, and SHA-256. This includes 21 copies in
   authorized local storage. Fourteen archived PDFs were restored to readable
-  private storage from the verified Git baseline. The archive's [screening
-  checkpoint](https://github.com/GeorgeFejer91/pps-kit-publications/commit/11082e0c42aec014a11d77e26bd44c0db403618d)
-  preserves Chiarella et al.'s official conference abstract. Screening leads,
-  cited editions, and exact supplements remain open. Resume from the private
-  source-gap handoff after eligible institutional sign-in.
+  private storage from the verified Git baseline. Four owner-supplied PDFs
+  match the [private archive checkpoint](https://github.com/GeorgeFejer91/pps-kit-publications/commit/9676fba744dab3f114649fb48d527423bc360dd8).
+  These cover Teraoka, the ICSC proceedings, Paredes, and the online-first
+  Lucarini article. Forty-five retrieval entries remain, including the
+  issue-formatted Lucarini copy. Continue from the private source-gap handoff
+  after eligible institutional sign-in.
 
 ## Domain migration — 2026-11-10
 
