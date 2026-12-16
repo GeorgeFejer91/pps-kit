@@ -20,9 +20,18 @@ The [preprint formatting rules](research/publication/README.md#preprint-formatti
 require the *Nature Human Behaviour* Resource gate before submission-ready
 handoff. The private manuscript uses 36 consecutively numbered references
 and retains the full 94-record catalogue in its supplement.
-[Format-check run 46745040507](https://github.com/GeorgeFejer91/pps-kit-paper/actions/runs/46745040507)
-passed on private review commit `f9056f9`. The next submission checks are
-author and release metadata, declarations, and the final rendered files.
+
+**Scoping review goal (2026-12-16) — OPEN.** Finish the review of
+audio–tactile peripersonal space experiments in the companion Resource
+manuscript. The [private manuscript checklist](https://github.com/GeorgeFejer91/pps-kit-paper/blob/eaf0ff088fe37ec02a7d0adb0c337b9dfb866ccf/manuscript-checklist.md#1-set-the-scope)
+owns the remaining decisions. Branch `codex/pps-scoping-review` at
+`eaf0ff0` reconciles the catalogue and source locations, records the PubMed
+update and supplemental screen, and checks the synthesis with linked
+versions grouped. The local review checks, five format tests and
+[remote Resource check](https://github.com/GeorgeFejer91/pps-kit-paper/actions/runs/49843205108)
+passed. A private reading copy was inspected. Confirm historical review
+procedures, funding and the disposition of unresolved reports with the
+authors. Keep the public preprint, release and submission decisions separate.
 
 - **Goal:** deliver the [standalone study preview PWA and offline Planner +
   Runner suite](evolving_goals.md#2026-11-10--two-ways-to-use-pps-kit), with the
@@ -256,15 +265,16 @@ author and release metadata, declarations, and the final rendered files.
   journal and conference drafts, with the profile-preparation result traced to
   the recorded software evaluation. Select a venue and recheck that result
   on the software revision the submission will cite.
-- **Publication archive (2026-12-09):** all 94 main PDFs matched the private
+- **Publication archive (2026-12-16):** all 94 main PDFs matched the private
   archive's recorded size, page count, and SHA-256. This includes 21 copies in
   authorized local storage. Fourteen archived PDFs were restored to readable
   private storage from the verified Git baseline. Four owner-supplied PDFs
   match the [private archive checkpoint](https://github.com/GeorgeFejer91/pps-kit-publications/commit/9676fba744dab3f114649fb48d527423bc360dd8).
   These cover Teraoka, the ICSC proceedings, Paredes, and the online-first
   Lucarini article. Forty-five retrieval entries remain, including the
-  issue-formatted Lucarini copy. Continue from the private source-gap handoff
-  after eligible institutional sign-in.
+  issue-formatted Lucarini copy. These are acquisition requests for mixed
+  source types and editions. Keep them separate from eligibility decisions.
+  Continue licensed retrieval from the private handoff after sign-in.
 
 ## Domain migration — 2026-11-10
 
